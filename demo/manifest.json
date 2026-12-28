@@ -1,0 +1,8 @@
+{
+ "schema": 1,
+ "files": [
+  "demo-words.json",
+  "demo-phrases.json",
+  "demo-grammar.json"
+ ]
+}

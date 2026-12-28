@@ -1,0 +1,2101 @@
+{
+ "schema": 1,
+ "batch_id": "w-c1-001",
+ "kind": "words",
+ "items": [
+  {
+   "id": "c1-trying",
+   "level": "C1",
+   "headword": "trying",
+   "variants": [],
+   "pos": "adjective",
+   "register": "neutral",
+   "definition": "annoying and difficult to deal with",
+   "german": [
+    "anstrengend",
+    "nervig",
+    "schwierig"
+   ],
+   "examples": [
+    "It has been a very trying week at the office.",
+    "The twins can be rather trying when they are tired."
+   ],
+   "gap": {
+    "text": "Waiting five hours at the airport was a very _____ experience.",
+    "answers": [
+     "trying"
+    ]
+   },
+   "choice": {
+    "text": "Her constant complaints are extremely _____.",
+    "options": [
+     "testing out",
+     "trying",
+     "striving",
+     "tempting"
+    ],
+    "answer": 1,
+    "why": "'Trying' describes something that tests your patience."
+   },
+   "collocations": [
+    "a trying time",
+    "a trying day"
+   ],
+   "family": [],
+   "synonyms": [
+    "tiresome",
+    "exasperating"
+   ],
+   "sense_group": null,
+   "explain_model": "It means that something is hard to put up with and tests your patience.",
+   "source_words": [
+    "trying"
+   ]
+  },
+  {
+   "id": "c1-removed",
+   "level": "C1",
+   "headword": "removed",
+   "variants": [],
+   "pos": "adjective",
+   "register": "formal",
+   "definition": "very different from something, or not closely connected with it",
+   "german": [
+    "weit entfernt von",
+    "losgelöst"
+   ],
+   "examples": [
+    "His account is far removed from what really happened.",
+    "Life on the island felt completely removed from modern worries."
+   ],
+   "gap": {
+    "text": "The film is far _____ from the novel it is based on.",
+    "answers": [
+     "removed"
+    ]
+   },
+   "choice": {
+    "text": "These theories are far _____ from everyday experience.",
+    "options": [
+     "withdrawn",
+     "removed",
+     "moved",
+     "deleted"
+    ],
+    "answer": 1,
+    "why": "The fixed pattern is 'far removed from'."
+   },
+   "collocations": [
+    "far removed from",
+    "once removed"
+   ],
+   "family": [],
+   "synonyms": [
+    "distant",
+    "detached"
+   ],
+   "sense_group": null,
+   "explain_model": "It means that one thing has very little to do with another.",
+   "source_words": [
+    "removed"
+   ]
+  },
+  {
+   "id": "c1-jersey",
+   "level": "C1",
+   "headword": "jersey",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "a shirt worn by a member of a sports team, or a warm knitted top",
+   "german": [
+    "Trikot",
+    "Pullover"
+   ],
+   "examples": [
+    "The captain held up his number ten jersey to the crowd.",
+    "She pulled on a thick wool jersey before going outside."
+   ],
+   "gap": {
+    "text": "Fans queued to buy the team's new _____.",
+    "answers": [
+     "jersey",
+     "jerseys"
+    ]
+   },
+   "choice": {
+    "text": "The cyclist in the yellow _____ is leading the race.",
+    "options": [
+     "blouse",
+     "uniform",
+     "jersey",
+     "costume"
+    ],
+    "answer": 2,
+    "why": "The leader of a cycle race wears the 'yellow jersey'."
+   },
+   "collocations": [
+    "the yellow jersey",
+    "a football jersey"
+   ],
+   "family": [],
+   "synonyms": [
+    "sweater",
+    "shirt"
+   ],
+   "sense_group": null,
+   "explain_model": "A top that players wear to show which team they belong to.",
+   "source_words": [
+    "jersey"
+   ]
+  },
+  {
+   "id": "c1-coverage",
+   "level": "C1",
+   "headword": "coverage",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "the way a news story is reported in the media",
+   "german": [
+    "Berichterstattung"
+   ],
+   "examples": [
+    "The trial received wide coverage in the national press.",
+    "Live coverage of the election starts at six."
+   ],
+   "gap": {
+    "text": "The scandal attracted extensive media _____.",
+    "answers": [
+     "coverage"
+    ]
+   },
+   "choice": {
+    "text": "The channel's _____ of the floods was criticised as sensational.",
+    "options": [
+     "coverage",
+     "cover",
+     "publicity",
+     "covering"
+    ],
+    "answer": 0,
+    "why": "'Coverage' is the usual word for how the media report an event."
+   },
+   "collocations": [
+    "media coverage",
+    "live coverage",
+    "extensive coverage"
+   ],
+   "family": [],
+   "synonyms": [
+    "reporting"
+   ],
+   "sense_group": null,
+   "explain_model": "It is the amount and kind of attention that news media give to something.",
+   "source_words": [
+    "coverage"
+   ]
+  },
+  {
+   "id": "c1-debut",
+   "level": "C1",
+   "headword": "debut",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "a person's first public appearance or first piece of work of a kind",
+   "german": [
+    "Debüt",
+    "erster Auftritt"
+   ],
+   "examples": [
+    "The singer made her debut at a small club in Leipzig.",
+    "His debut novel won two prizes."
+   ],
+   "gap": {
+    "text": "The young striker made his _____ for the club on Saturday.",
+    "answers": [
+     "debut"
+    ]
+   },
+   "choice": {
+    "text": "The band's _____ album sold surprisingly well.",
+    "options": [
+     "entry",
+     "debut",
+     "premiere",
+     "opening"
+    ],
+    "answer": 1,
+    "why": "A first album by an artist is a 'debut album'."
+   },
+   "collocations": [
+    "make your debut",
+    "debut album"
+   ],
+   "family": [],
+   "synonyms": [
+    "first appearance"
+   ],
+   "sense_group": null,
+   "explain_model": "It is the first time someone performs or publishes something in public.",
+   "source_words": [
+    "debut"
+   ]
+  },
+  {
+   "id": "c1-premier",
+   "level": "C1",
+   "headword": "premier",
+   "variants": [],
+   "pos": "adjective",
+   "register": "formal",
+   "definition": "best or most important",
+   "german": [
+    "führend",
+    "erstklassig"
+   ],
+   "examples": [
+    "The city is the region's premier tourist destination.",
+    "It is one of the country's premier research centres."
+   ],
+   "gap": {
+    "text": "This is the nation's _____ event for young scientists.",
+    "answers": [
+     "premier"
+    ]
+   },
+   "choice": {
+    "text": "Wimbledon is often called the world's _____ tennis tournament.",
+    "options": [
+     "premiere",
+     "premier",
+     "primitive",
+     "primary"
+    ],
+    "answer": 1,
+    "why": "'Premier' means the most important or highest in rank."
+   },
+   "collocations": [
+    "premier league",
+    "premier event"
+   ],
+   "family": [],
+   "synonyms": [
+    "leading",
+    "foremost"
+   ],
+   "sense_group": null,
+   "explain_model": "It describes the one that ranks above the others.",
+   "source_words": [
+    "premier"
+   ]
+  },
+  {
+   "id": "c1-cite",
+   "level": "C1",
+   "headword": "cite",
+   "variants": [],
+   "pos": "verb",
+   "register": "formal",
+   "definition": "to mention something as an example, reason or proof",
+   "german": [
+    "anführen",
+    "zitieren"
+   ],
+   "examples": [
+    "The report cites poor planning as the main cause.",
+    "She cited three studies to support her argument."
+   ],
+   "gap": {
+    "text": "He _____ family reasons for his sudden resignation.",
+    "answers": [
+     "cited"
+    ]
+   },
+   "choice": {
+    "text": "Several experts _____ this case when discussing privacy.",
+    "options": [
+     "cite",
+     "sight",
+     "site",
+     "recite"
+    ],
+    "answer": 0,
+    "why": "'Cite' means to mention as evidence; 'site' is a place."
+   },
+   "collocations": [
+    "cite an example",
+    "cite as a reason"
+   ],
+   "family": [
+    {
+     "form": "citation",
+     "pos": "noun",
+     "text": "The essay lost marks for a missing _____.",
+     "answers": [
+      "citation"
+     ]
+    }
+   ],
+   "synonyms": [
+    "quote",
+    "mention"
+   ],
+   "sense_group": null,
+   "explain_model": "To refer to something in order to support what you are saying.",
+   "source_words": [
+    "cite"
+   ]
+  },
+  {
+   "id": "c1-clinical",
+   "level": "C1",
+   "headword": "clinical",
+   "variants": [],
+   "pos": "adjective",
+   "register": "formal",
+   "definition": "showing no emotion; cold and exact",
+   "german": [
+    "nüchtern",
+    "gefühllos",
+    "klinisch"
+   ],
+   "examples": [
+    "He described the accident with clinical precision.",
+    "The white walls gave the room a rather clinical feel."
+   ],
+   "gap": {
+    "text": "Her tone was so _____ that nobody could tell she cared.",
+    "answers": [
+     "clinical"
+    ]
+   },
+   "choice": {
+    "text": "The striker finished the chance with _____ efficiency.",
+    "options": [
+     "medical",
+     "hospital",
+     "sterile",
+     "clinical"
+    ],
+    "answer": 3,
+    "why": "'Clinical efficiency' means calm, exact skill without emotion."
+   },
+   "collocations": [
+    "clinical precision",
+    "clinical trial"
+   ],
+   "family": [],
+   "synonyms": [
+    "detached",
+    "impersonal"
+   ],
+   "sense_group": null,
+   "explain_model": "It describes behaviour or places that seem to have no warmth or feeling.",
+   "source_words": [
+    "clinical"
+   ]
+  },
+  {
+   "id": "c1-sacrifice",
+   "level": "C1",
+   "headword": "sacrifice",
+   "variants": [],
+   "pos": "verb",
+   "register": "neutral",
+   "definition": "to give up something valuable in order to get or protect something else",
+   "german": [
+    "opfern",
+    "aufgeben"
+   ],
+   "examples": [
+    "She sacrificed her weekends to finish the course.",
+    "We should not sacrifice quality for speed."
+   ],
+   "gap": {
+    "text": "He was not prepared to _____ his health for his career.",
+    "answers": [
+     "sacrifice"
+    ]
+   },
+   "choice": {
+    "text": "Many parents _____ their own comfort for their children.",
+    "options": [
+     "sacrifice",
+     "lose",
+     "spend",
+     "waste"
+    ],
+    "answer": 0,
+    "why": "'Sacrifice' means giving something up on purpose for a greater aim."
+   },
+   "collocations": [
+    "make sacrifices",
+    "sacrifice quality"
+   ],
+   "family": [],
+   "synonyms": [
+    "give up",
+    "forgo"
+   ],
+   "sense_group": null,
+   "explain_model": "To accept losing something important because something else matters more.",
+   "source_words": [
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "c1-carrier",
+   "level": "C1",
+   "headword": "carrier",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "a person or animal that can pass on a disease, often without being ill",
+   "german": [
+    "Überträger",
+    "Träger"
+   ],
+   "examples": [
+    "He turned out to be a carrier of the virus.",
+    "Mosquitoes are carriers of several serious diseases."
+   ],
+   "gap": {
+    "text": "She is healthy herself but is a _____ of the faulty gene.",
+    "answers": [
+     "carrier"
+    ]
+   },
+   "choice": {
+    "text": "Rats were long blamed as the main _____ of the plague.",
+    "options": [
+     "carriers",
+     "containers",
+     "porters",
+     "bearers"
+    ],
+    "answer": 0,
+    "why": "'Carrier' is the medical word for someone who passes on a disease or gene."
+   },
+   "collocations": [
+    "a disease carrier",
+    "a gene carrier"
+   ],
+   "family": [],
+   "synonyms": [],
+   "sense_group": null,
+   "explain_model": "Someone who has something in their body that can be passed to others.",
+   "source_words": [
+    "carrier"
+   ]
+  },
+  {
+   "id": "c1-mechanism",
+   "level": "C1",
+   "headword": "mechanism",
+   "variants": [],
+   "pos": "noun",
+   "register": "formal",
+   "definition": "a system or process for getting something done",
+   "german": [
+    "Mechanismus",
+    "Verfahren"
+   ],
+   "examples": [
+    "There is no mechanism for dealing with complaints.",
+    "Laughter can be a way of coping, a kind of defence mechanism."
+   ],
+   "gap": {
+    "text": "We need a _____ for checking that the rules are followed.",
+    "answers": [
+     "mechanism"
+    ]
+   },
+   "choice": {
+    "text": "The body has a natural _____ for controlling temperature.",
+    "options": [
+     "machine",
+     "machinery",
+     "engine",
+     "mechanism"
+    ],
+    "answer": 3,
+    "why": "A natural process that does a job is a 'mechanism'."
+   },
+   "collocations": [
+    "a defence mechanism",
+    "a coping mechanism"
+   ],
+   "family": [],
+   "synonyms": [
+    "system",
+    "procedure"
+   ],
+   "sense_group": null,
+   "explain_model": "It is an arranged way in which something works or is achieved.",
+   "source_words": [
+    "mechanism"
+   ]
+  },
+  {
+   "id": "c1-hack",
+   "level": "C1",
+   "headword": "hack",
+   "variants": [],
+   "pos": "verb",
+   "register": "informal",
+   "definition": "to get into a computer system without permission",
+   "german": [
+    "hacken",
+    "eindringen"
+   ],
+   "examples": [
+    "Someone hacked into the school's website last night.",
+    "Her email account had been hacked."
+   ],
+   "gap": {
+    "text": "Criminals managed to _____ into the bank's database.",
+    "answers": [
+     "hack"
+    ]
+   },
+   "choice": {
+    "text": "It is surprisingly easy to _____ a weak password system.",
+    "options": [
+     "chop",
+     "hack",
+     "mine",
+     "cut"
+    ],
+    "answer": 1,
+    "why": "'Hack' is used for breaking into computer systems."
+   },
+   "collocations": [
+    "hack into a system"
+   ],
+   "family": [
+    {
+     "form": "hacker",
+     "pos": "noun",
+     "text": "The _____ stole thousands of customer records.",
+     "answers": [
+      "hacker"
+     ]
+    }
+   ],
+   "synonyms": [
+    "break into"
+   ],
+   "sense_group": null,
+   "explain_model": "To enter someone else's computer or account illegally.",
+   "source_words": [
+    "hack"
+   ]
+  },
+  {
+   "id": "c1-grounds",
+   "level": "C1",
+   "headword": "grounds",
+   "variants": [],
+   "pos": "plural noun",
+   "register": "formal",
+   "definition": "reasons for doing or believing something",
+   "german": [
+    "Gründe",
+    "Grundlage"
+   ],
+   "examples": [
+    "She was dismissed on the grounds of misconduct.",
+    "We have good grounds for believing the story."
+   ],
+   "gap": {
+    "text": "He refused to take part on moral _____.",
+    "answers": [
+     "grounds"
+    ]
+   },
+   "choice": {
+    "text": "The request was rejected on the _____ that it was too expensive.",
+    "options": [
+     "bases",
+     "soils",
+     "grounds",
+     "floors"
+    ],
+    "answer": 2,
+    "why": "The fixed expression is 'on the grounds that'."
+   },
+   "collocations": [
+    "on the grounds that",
+    "grounds for complaint"
+   ],
+   "family": [],
+   "synonyms": [
+    "reasons",
+    "basis"
+   ],
+   "sense_group": null,
+   "explain_model": "The facts or reasons that justify an action or opinion.",
+   "source_words": [
+    "grounds"
+   ]
+  },
+  {
+   "id": "c1-con",
+   "level": "C1",
+   "headword": "con",
+   "variants": [],
+   "pos": "noun",
+   "register": "informal",
+   "definition": "a trick used to get money from people or to deceive them",
+   "german": [
+    "Betrug",
+    "Schwindel"
+   ],
+   "examples": [
+    "The free holiday offer was just a con.",
+    "He lost his savings in an elaborate con."
+   ],
+   "gap": {
+    "text": "Paying that much for tap water is a complete _____.",
+    "answers": [
+     "con"
+    ]
+   },
+   "choice": {
+    "text": "Police warned pensioners about a telephone _____.",
+    "options": [
+     "theft",
+     "con",
+     "bribe",
+     "forgery"
+    ],
+    "answer": 1,
+    "why": "'A con' is a scheme to cheat people out of money."
+   },
+   "collocations": [
+    "a con artist",
+    "a con trick"
+   ],
+   "family": [],
+   "synonyms": [
+    "scam",
+    "swindle"
+   ],
+   "sense_group": null,
+   "explain_model": "It is a dishonest plan that persuades people to hand over money.",
+   "source_words": [
+    "con"
+   ]
+  },
+  {
+   "id": "c1-chill",
+   "level": "C1",
+   "headword": "chill",
+   "variants": [],
+   "pos": "noun",
+   "register": "literary",
+   "definition": "a sudden feeling of fear",
+   "german": [
+    "Schauder",
+    "Gänsehaut"
+   ],
+   "examples": [
+    "The scream sent a chill down my spine.",
+    "A chill ran through the audience as the lights went out."
+   ],
+   "gap": {
+    "text": "His quiet threat sent a _____ down her back.",
+    "answers": [
+     "chill"
+    ]
+   },
+   "choice": {
+    "text": "I felt a _____ when I realised the door was already open.",
+    "options": [
+     "freeze",
+     "chill",
+     "frost",
+     "cold"
+    ],
+    "answer": 1,
+    "why": "'Send a chill down your spine' is a fixed expression."
+   },
+   "collocations": [
+    "send a chill down your spine"
+   ],
+   "family": [],
+   "synonyms": [
+    "shiver",
+    "shudder"
+   ],
+   "sense_group": null,
+   "explain_model": "A cold feeling that you get when something frightens you.",
+   "source_words": [
+    "chill"
+   ]
+  },
+  {
+   "id": "c1-comprise",
+   "level": "C1",
+   "headword": "comprise",
+   "variants": [],
+   "pos": "verb",
+   "register": "formal",
+   "definition": "to consist of; to be made up of",
+   "german": [
+    "umfassen",
+    "bestehen aus"
+   ],
+   "examples": [
+    "The collection comprises over two hundred paintings.",
+    "Women comprise just a third of the committee."
+   ],
+   "gap": {
+    "text": "The course _____ lectures, seminars and a final project.",
+    "answers": [
+     "comprises"
+    ]
+   },
+   "choice": {
+    "text": "The flat _____ two bedrooms, a kitchen and a bathroom.",
+    "options": [
+     "composes",
+     "consists",
+     "comprises",
+     "involves"
+    ],
+    "answer": 2,
+    "why": "'Comprise' takes no preposition; 'consist' needs 'of'."
+   },
+   "collocations": [
+    "be comprised of"
+   ],
+   "family": [],
+   "synonyms": [
+    "consist of",
+    "include"
+   ],
+   "sense_group": null,
+   "explain_model": "To have the things mentioned as its parts or members.",
+   "source_words": [
+    "comprise"
+   ]
+  },
+  {
+   "id": "c1-legacy",
+   "level": "C1",
+   "headword": "legacy",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "something that remains from an earlier time or a person's life",
+   "german": [
+    "Vermächtnis",
+    "Erbe",
+    "Hinterlassenschaft"
+   ],
+   "examples": [
+    "The war left a legacy of mistrust.",
+    "Her greatest legacy is the school she founded."
+   ],
+   "gap": {
+    "text": "The new stadium is a lasting _____ of the Games.",
+    "answers": [
+     "legacy"
+    ]
+   },
+   "choice": {
+    "text": "He inherited a _____ of debt from the previous manager.",
+    "options": [
+     "tradition",
+     "memory",
+     "history",
+     "legacy"
+    ],
+    "answer": 3,
+    "why": "A 'legacy of debt' is something handed on from the past."
+   },
+   "collocations": [
+    "leave a legacy",
+    "a lasting legacy"
+   ],
+   "family": [],
+   "synonyms": [
+    "inheritance"
+   ],
+   "sense_group": null,
+   "explain_model": "What continues to exist because of someone or something in the past.",
+   "source_words": [
+    "legacy"
+   ]
+  },
+  {
+   "id": "c1-hence",
+   "level": "C1",
+   "headword": "hence",
+   "variants": [],
+   "pos": "adverb",
+   "register": "formal",
+   "definition": "for this reason",
+   "german": [
+    "daher",
+    "folglich"
+   ],
+   "examples": [
+    "The ground is wet, hence the need for boots.",
+    "Demand has risen and hence so have prices."
+   ],
+   "gap": {
+    "text": "The factory closed; _____ the high local unemployment.",
+    "answers": [
+     "hence"
+    ]
+   },
+   "choice": {
+    "text": "She grew up in Madrid, _____ her fluent Spanish.",
+    "options": [
+     "since",
+     "whereas",
+     "hence",
+     "thereby"
+    ],
+    "answer": 2,
+    "why": "'Hence' can be followed directly by a noun phrase."
+   },
+   "collocations": [
+    "hence the need for"
+   ],
+   "family": [],
+   "synonyms": [
+    "thus",
+    "therefore"
+   ],
+   "sense_group": null,
+   "explain_model": "It introduces a result of what has just been said.",
+   "source_words": [
+    "hence"
+   ]
+  },
+  {
+   "id": "c1-whilst",
+   "level": "C1",
+   "headword": "whilst",
+   "variants": [],
+   "pos": "conjunction",
+   "register": "formal",
+   "definition": "during the time that, or although",
+   "german": [
+    "während",
+    "wohingegen"
+   ],
+   "examples": [
+    "Please remain seated whilst the vehicle is moving.",
+    "Whilst I see your point, I cannot agree."
+   ],
+   "gap": {
+    "text": "_____ the plan is attractive, it is far too costly.",
+    "answers": [
+     "whilst",
+     "while"
+    ]
+   },
+   "choice": {
+    "text": "He checked his phone _____ waiting for the bus.",
+    "options": [
+     "despite",
+     "whilst",
+     "meanwhile",
+     "during"
+    ],
+    "answer": 1,
+    "why": "Only 'whilst' can introduce this verb form; 'during' needs a noun."
+   },
+   "collocations": [
+    "whilst we are on the subject"
+   ],
+   "family": [],
+   "synonyms": [
+    "while",
+    "although"
+   ],
+   "sense_group": null,
+   "explain_model": "It joins two things that happen together or that contrast.",
+   "source_words": [
+    "whilst"
+   ]
+  },
+  {
+   "id": "c1-charter",
+   "level": "C1",
+   "headword": "charter",
+   "variants": [],
+   "pos": "noun",
+   "register": "formal",
+   "definition": "an official written statement of rights, rules or aims",
+   "german": [
+    "Charta",
+    "Satzung"
+   ],
+   "examples": [
+    "The charter guarantees freedom of expression.",
+    "Members drew up a charter for the new association."
+   ],
+   "gap": {
+    "text": "The university was founded by royal _____.",
+    "answers": [
+     "charter"
+    ]
+   },
+   "choice": {
+    "text": "Every member state has signed the _____ of the organisation.",
+    "options": [
+     "chart",
+     "charter",
+     "contract",
+     "card"
+    ],
+    "answer": 1,
+    "why": "A founding statement of rights and aims is a 'charter'."
+   },
+   "collocations": [
+    "royal charter",
+    "a charter of rights"
+   ],
+   "family": [],
+   "synonyms": [
+    "constitution"
+   ],
+   "sense_group": null,
+   "explain_model": "A formal document that sets out what a body stands for and may do.",
+   "source_words": [
+    "charter"
+   ]
+  },
+  {
+   "id": "c1-acre",
+   "level": "C1",
+   "headword": "acre",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "a unit for measuring land, equal to about 4,047 square metres",
+   "german": [
+    "Morgen (Flächenmaß)",
+    "Acre"
+   ],
+   "examples": [
+    "They own a farm of about fifty acres.",
+    "The fire destroyed thousands of acres of forest."
+   ],
+   "gap": {
+    "text": "The house stands in half an _____ of garden.",
+    "answers": [
+     "acre"
+    ]
+   },
+   "choice": {
+    "text": "Wheat was planted on every _____ of the estate.",
+    "options": [
+     "tonne",
+     "litre",
+     "acre",
+     "mile"
+    ],
+    "answer": 2,
+    "why": "'Half an acre' is a typical British way to give the size of land."
+   },
+   "collocations": [
+    "acres of land"
+   ],
+   "family": [],
+   "synonyms": [
+    "piece of land"
+   ],
+   "sense_group": null,
+   "explain_model": "A measure of how big an area of ground is, used in Britain and the US.",
+   "source_words": [
+    "acre"
+   ]
+  },
+  {
+   "id": "c1-scenario",
+   "level": "C1",
+   "headword": "scenario",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "a description of what could possibly happen",
+   "german": [
+    "Szenario"
+   ],
+   "examples": [
+    "The worst-case scenario is that we lose the contract.",
+    "Imagine a scenario in which all the shops are closed."
+   ],
+   "gap": {
+    "text": "In the most likely _____, prices will rise slightly.",
+    "answers": [
+     "scenario"
+    ]
+   },
+   "choice": {
+    "text": "Scientists have modelled a _____ where sea levels rise by a metre.",
+    "options": [
+     "scenario",
+     "screenplay",
+     "scene",
+     "scenery"
+    ],
+    "answer": 0,
+    "why": "A possible future situation is a 'scenario'."
+   },
+   "collocations": [
+    "worst-case scenario",
+    "best-case scenario"
+   ],
+   "family": [],
+   "synonyms": [
+    "situation",
+    "possibility"
+   ],
+   "sense_group": null,
+   "explain_model": "An imagined course of events that might come true.",
+   "source_words": [
+    "scenario"
+   ]
+  },
+  {
+   "id": "c1-contractor",
+   "level": "C1",
+   "headword": "contractor",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "a person or company that is paid to do work for another organisation",
+   "german": [
+    "Auftragnehmer",
+    "Bauunternehmer"
+   ],
+   "examples": [
+    "The council hired a private contractor to repair the roads.",
+    "She works as an independent contractor in IT."
+   ],
+   "gap": {
+    "text": "The building _____ says the work will take six months.",
+    "answers": [
+     "contractor"
+    ]
+   },
+   "choice": {
+    "text": "The government awarded the project to a defence _____.",
+    "options": [
+     "construction",
+     "employer",
+     "contractor",
+     "contract"
+    ],
+    "answer": 2,
+    "why": "A firm hired to carry out work is a 'contractor'."
+   },
+   "collocations": [
+    "building contractor",
+    "independent contractor"
+   ],
+   "family": [],
+   "synonyms": [
+    "supplier",
+    "builder"
+   ],
+   "sense_group": null,
+   "explain_model": "Someone who does a particular job for a fee without being on the staff.",
+   "source_words": [
+    "contractor"
+   ]
+  },
+  {
+   "id": "c1-convict",
+   "level": "C1",
+   "headword": "convict",
+   "variants": [],
+   "pos": "verb",
+   "register": "formal",
+   "definition": "to decide in a court of law that someone is guilty",
+   "german": [
+    "verurteilen",
+    "schuldig sprechen"
+   ],
+   "examples": [
+    "The jury convicted him of fraud.",
+    "She was convicted on the evidence of two witnesses."
+   ],
+   "gap": {
+    "text": "He was _____ of theft and fined.",
+    "answers": [
+     "convicted"
+    ]
+   },
+   "choice": {
+    "text": "There was not enough evidence to _____ the suspect.",
+    "options": [
+     "convict",
+     "punish",
+     "condemn",
+     "sentence"
+    ],
+    "answer": 0,
+    "why": "'Convict' means to find guilty; 'sentence' means to set the punishment."
+   },
+   "collocations": [
+    "be convicted of"
+   ],
+   "family": [
+    {
+     "form": "conviction",
+     "pos": "noun",
+     "text": "He had a previous _____ for dangerous driving.",
+     "answers": [
+      "conviction"
+     ]
+    }
+   ],
+   "synonyms": [
+    "find guilty"
+   ],
+   "sense_group": null,
+   "explain_model": "A court does this when it decides that a person committed a crime.",
+   "source_words": [
+    "convict",
+    "conviction"
+   ]
+  },
+  {
+   "id": "c1-collaboration",
+   "level": "C1",
+   "headword": "collaboration",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "the act of working with others to produce something",
+   "german": [
+    "Zusammenarbeit"
+   ],
+   "examples": [
+    "The film is a collaboration between two studios.",
+    "We work in close collaboration with local schools."
+   ],
+   "gap": {
+    "text": "The research was carried out in _____ with a Danish team.",
+    "answers": [
+     "collaboration"
+    ]
+   },
+   "choice": {
+    "text": "The album is the result of a fruitful _____ between the two artists.",
+    "options": [
+     "collaboration",
+     "collection",
+     "combination",
+     "cooperative"
+    ],
+    "answer": 0,
+    "why": "Creating something together is a 'collaboration'."
+   },
+   "collocations": [
+    "in collaboration with",
+    "close collaboration"
+   ],
+   "family": [
+    {
+     "form": "collaborate",
+     "pos": "verb",
+     "text": "The two firms agreed to _____ on the design.",
+     "answers": [
+      "collaborate"
+     ]
+    },
+    {
+     "form": "collaborative",
+     "pos": "adjective",
+     "text": "Writing the report was a _____ effort.",
+     "answers": [
+      "collaborative"
+     ]
+    },
+    {
+     "form": "collaborator",
+     "pos": "noun",
+     "text": "She is his long-time _____ on the project.",
+     "answers": [
+      "collaborator"
+     ]
+    }
+   ],
+   "synonyms": [
+    "cooperation",
+    "teamwork"
+   ],
+   "sense_group": null,
+   "explain_model": "People or groups join forces to create or achieve something.",
+   "source_words": [
+    "collaboration",
+    "collaborate",
+    "collaborative",
+    "collaborator"
+   ]
+  },
+  {
+   "id": "c1-diversity",
+   "level": "C1",
+   "headword": "diversity",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "the fact that many different types of people or things are included",
+   "german": [
+    "Vielfalt"
+   ],
+   "examples": [
+    "The city is proud of its cultural diversity.",
+    "The reef supports a remarkable diversity of life."
+   ],
+   "gap": {
+    "text": "The company wants greater _____ among its staff.",
+    "answers": [
+     "diversity"
+    ]
+   },
+   "choice": {
+    "text": "The _____ of opinions made the discussion lively.",
+    "options": [
+     "divide",
+     "diversion",
+     "division",
+     "diversity"
+    ],
+    "answer": 3,
+    "why": "'Diversity' means a wide variety."
+   },
+   "collocations": [
+    "cultural diversity",
+    "biological diversity"
+   ],
+   "family": [],
+   "synonyms": [
+    "variety"
+   ],
+   "sense_group": null,
+   "explain_model": "A group has this when its members differ in many ways.",
+   "source_words": [
+    "diversity"
+   ]
+  },
+  {
+   "id": "c1-quest",
+   "level": "C1",
+   "headword": "quest",
+   "variants": [],
+   "pos": "noun",
+   "register": "literary",
+   "definition": "a long and difficult search for something",
+   "german": [
+    "Suche",
+    "Streben"
+   ],
+   "examples": [
+    "Their quest for the truth lasted many years.",
+    "He set out on a quest to find his birth family."
+   ],
+   "gap": {
+    "text": "Scientists continue their _____ for a cure.",
+    "answers": [
+     "quest"
+    ]
+   },
+   "choice": {
+    "text": "In her _____ for perfection, she rewrote the chapter ten times.",
+    "options": [
+     "quest",
+     "request",
+     "inquest",
+     "question"
+    ],
+    "answer": 0,
+    "why": "'In your quest for' means while trying hard to find or achieve something."
+   },
+   "collocations": [
+    "a quest for knowledge"
+   ],
+   "family": [],
+   "synonyms": [
+    "search",
+    "pursuit"
+   ],
+   "sense_group": null,
+   "explain_model": "A determined attempt over a long time to find something.",
+   "source_words": [
+    "quest"
+   ]
+  },
+  {
+   "id": "c1-amateur",
+   "level": "C1",
+   "headword": "amateur",
+   "variants": [],
+   "pos": "adjective",
+   "register": "neutral",
+   "definition": "doing something for enjoyment, not as a paid job",
+   "german": [
+    "Amateur-",
+    "Hobby-"
+   ],
+   "examples": [
+    "He is a keen amateur photographer.",
+    "The play was performed by an amateur theatre group."
+   ],
+   "gap": {
+    "text": "She won the _____ golf championship twice.",
+    "answers": [
+     "amateur"
+    ]
+   },
+   "choice": {
+    "text": "The club is open to _____ astronomers of all ages.",
+    "options": [
+     "spare",
+     "amateurish",
+     "amateur",
+     "immature"
+    ],
+    "answer": 2,
+    "why": "Someone who does an activity as a hobby is an 'amateur'."
+   },
+   "collocations": [
+    "amateur dramatics",
+    "amateur athlete"
+   ],
+   "family": [],
+   "synonyms": [
+    "non-professional"
+   ],
+   "sense_group": null,
+   "explain_model": "It describes people who are not paid for what they do.",
+   "source_words": [
+    "amateur"
+   ]
+  },
+  {
+   "id": "c1-suspension",
+   "level": "C1",
+   "headword": "suspension",
+   "variants": [],
+   "pos": "noun",
+   "register": "formal",
+   "definition": "a temporary stopping of something, or removal from a job or team",
+   "german": [
+    "Suspendierung",
+    "Aussetzung"
+   ],
+   "examples": [
+    "The player received a two-match suspension.",
+    "Heavy snow led to the suspension of all flights."
+   ],
+   "gap": {
+    "text": "The strike caused the _____ of train services.",
+    "answers": [
+     "suspension"
+    ]
+   },
+   "choice": {
+    "text": "He is serving a _____ for breaking the club's rules.",
+    "options": [
+     "pension",
+     "suspicion",
+     "suspense",
+     "suspension"
+    ],
+    "answer": 3,
+    "why": "Being banned for a time is a 'suspension'; 'suspense' is excited waiting."
+   },
+   "collocations": [
+    "suspension of services"
+   ],
+   "family": [
+    {
+     "form": "suspend",
+     "pos": "verb",
+     "text": "The school may _____ pupils who bully others.",
+     "answers": [
+      "suspend"
+     ]
+    }
+   ],
+   "synonyms": [
+    "halt",
+    "ban"
+   ],
+   "sense_group": null,
+   "explain_model": "Something is stopped for a while, often as a punishment.",
+   "source_words": [
+    "suspension"
+   ]
+  },
+  {
+   "id": "c1-corps",
+   "level": "C1",
+   "headword": "corps",
+   "variants": [],
+   "pos": "noun",
+   "register": "formal",
+   "definition": "a group of people trained to do a particular kind of work together",
+   "german": [
+    "Korps",
+    "Stab"
+   ],
+   "examples": [
+    "The diplomatic corps attended the ceremony.",
+    "The press corps followed the president everywhere."
+   ],
+   "gap": {
+    "text": "She joined the medical _____ of the army.",
+    "answers": [
+     "corps"
+    ]
+   },
+   "choice": {
+    "text": "The announcement surprised the whole press _____.",
+    "options": [
+     "crop",
+     "corpse",
+     "core",
+     "corps"
+    ],
+    "answer": 3,
+    "why": "'Corps' is a group; 'corpse' is a dead body. The p and s are silent."
+   },
+   "collocations": [
+    "diplomatic corps",
+    "press corps"
+   ],
+   "family": [],
+   "synonyms": [
+    "body",
+    "unit"
+   ],
+   "sense_group": null,
+   "explain_model": "An organised team of people who share a special job.",
+   "source_words": [
+    "corps"
+   ]
+  },
+  {
+   "id": "c1-compel",
+   "level": "C1",
+   "headword": "compel",
+   "variants": [],
+   "pos": "verb",
+   "register": "formal",
+   "definition": "to force someone to do something",
+   "german": [
+    "zwingen",
+    "nötigen"
+   ],
+   "examples": [
+    "The law compels companies to publish their accounts.",
+    "I felt compelled to speak out."
+   ],
+   "gap": {
+    "text": "Ill health may _____ him to retire early.",
+    "answers": [
+     "compel"
+    ]
+   },
+   "choice": {
+    "text": "Rising costs could _____ the charity to close two centres.",
+    "options": [
+     "compel",
+     "impose",
+     "enforce",
+     "insist"
+    ],
+    "answer": 0,
+    "why": "'Compel' is followed by an object and 'to'."
+   },
+   "collocations": [
+    "feel compelled to"
+   ],
+   "family": [
+    {
+     "form": "compulsion",
+     "pos": "noun",
+     "text": "He felt a sudden _____ to laugh.",
+     "answers": [
+      "compulsion"
+     ]
+    }
+   ],
+   "synonyms": [
+    "force",
+    "oblige"
+   ],
+   "sense_group": null,
+   "explain_model": "To make a person act even if they do not want to.",
+   "source_words": [
+    "compel",
+    "compulsion"
+   ]
+  },
+  {
+   "id": "c1-isolated",
+   "level": "C1",
+   "headword": "isolated",
+   "variants": [],
+   "pos": "adjective",
+   "register": "neutral",
+   "definition": "happening only once, or far away from other places",
+   "german": [
+    "vereinzelt",
+    "abgelegen"
+   ],
+   "examples": [
+    "Police say it was an isolated incident.",
+    "They live in an isolated farmhouse."
+   ],
+   "gap": {
+    "text": "This was not an _____ case; there have been several like it.",
+    "answers": [
+     "isolated"
+    ]
+   },
+   "choice": {
+    "text": "The village becomes completely _____ when the road floods.",
+    "options": [
+     "lonely",
+     "separate",
+     "isolated",
+     "single"
+    ],
+    "answer": 2,
+    "why": "A place cut off from others is 'isolated'."
+   },
+   "collocations": [
+    "an isolated incident",
+    "an isolated area"
+   ],
+   "family": [
+    {
+     "form": "isolate",
+     "pos": "verb",
+     "text": "Doctors had to _____ the infected patients.",
+     "answers": [
+      "isolate"
+     ]
+    }
+   ],
+   "synonyms": [
+    "remote",
+    "one-off"
+   ],
+   "sense_group": null,
+   "explain_model": "Separated from other things, either in place or because it does not repeat.",
+   "source_words": [
+    "isolated",
+    "isolate"
+   ]
+  },
+  {
+   "id": "c1-pioneer",
+   "level": "C1",
+   "headword": "pioneer",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "one of the first people to develop or use something",
+   "german": [
+    "Pionier",
+    "Wegbereiter"
+   ],
+   "examples": [
+    "She was a pioneer in the field of heart surgery.",
+    "The early pioneers of aviation took enormous risks."
+   ],
+   "gap": {
+    "text": "He is regarded as a _____ of electronic music.",
+    "answers": [
+     "pioneer"
+    ]
+   },
+   "choice": {
+    "text": "The firm was a _____ in solar technology.",
+    "options": [
+     "founder",
+     "pioneer",
+     "beginner",
+     "explorer"
+    ],
+    "answer": 1,
+    "why": "Someone who leads the way in a new field is a 'pioneer'."
+   },
+   "collocations": [
+    "a pioneer of",
+    "pioneering work"
+   ],
+   "family": [],
+   "synonyms": [
+    "trailblazer",
+    "innovator"
+   ],
+   "sense_group": null,
+   "explain_model": "A person who does something before others and opens the way for them.",
+   "source_words": [
+    "pioneer"
+   ]
+  },
+  {
+   "id": "c1-dominant",
+   "level": "C1",
+   "headword": "dominant",
+   "variants": [],
+   "pos": "adjective",
+   "register": "neutral",
+   "definition": "more powerful, important or noticeable than others",
+   "german": [
+    "vorherrschend",
+    "dominant"
+   ],
+   "examples": [
+    "The company holds a dominant position in the market.",
+    "Red is the dominant colour in the painting."
+   ],
+   "gap": {
+    "text": "Tourism has become the _____ industry on the island.",
+    "answers": [
+     "dominant"
+    ]
+   },
+   "choice": {
+    "text": "English remains the _____ language of international science.",
+    "options": [
+     "dominating over",
+     "domestic",
+     "dominant",
+     "demanding"
+    ],
+    "answer": 2,
+    "why": "'Dominant' means strongest or most common."
+   },
+   "collocations": [
+    "a dominant position",
+    "a dominant role"
+   ],
+   "family": [
+    {
+     "form": "domination",
+     "pos": "noun",
+     "text": "The team's _____ of the league lasted a decade.",
+     "answers": [
+      "domination"
+     ]
+    }
+   ],
+   "synonyms": [
+    "leading",
+    "prevailing"
+   ],
+   "sense_group": null,
+   "explain_model": "It describes the one that has the most power or influence.",
+   "source_words": [
+    "dominant",
+    "domination",
+    "dominantly"
+   ]
+  },
+  {
+   "id": "c1-jurisdiction",
+   "level": "C1",
+   "headword": "jurisdiction",
+   "variants": [],
+   "pos": "noun",
+   "register": "formal",
+   "definition": "the legal power to make decisions about something",
+   "german": [
+    "Zuständigkeit",
+    "Gerichtsbarkeit"
+   ],
+   "examples": [
+    "The court has no jurisdiction over this matter.",
+    "Such crimes fall within the jurisdiction of the federal police."
+   ],
+   "gap": {
+    "text": "The case is outside the _____ of this court.",
+    "answers": [
+     "jurisdiction"
+    ]
+   },
+   "choice": {
+    "text": "Environmental matters come under the _____ of the regional government.",
+    "options": [
+     "judgement",
+     "jury",
+     "jurisdiction",
+     "justice"
+    ],
+    "answer": 2,
+    "why": "Official legal authority over an area or topic is 'jurisdiction'."
+   },
+   "collocations": [
+    "under the jurisdiction of"
+   ],
+   "family": [],
+   "synonyms": [
+    "authority"
+   ],
+   "sense_group": null,
+   "explain_model": "The right of a court or official body to deal with certain cases.",
+   "source_words": [
+    "jurisdiction"
+   ]
+  },
+  {
+   "id": "c1-transit",
+   "level": "C1",
+   "headword": "transit",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "the process of moving people or goods from one place to another",
+   "german": [
+    "Transport",
+    "Durchreise"
+   ],
+   "examples": [
+    "The parcel was damaged in transit.",
+    "Passengers in transit do not need a visa."
+   ],
+   "gap": {
+    "text": "Some of the goods were lost in _____.",
+    "answers": [
+     "transit"
+    ]
+   },
+   "choice": {
+    "text": "The city plans to improve its public _____ system.",
+    "options": [
+     "traffic",
+     "transition",
+     "transit",
+     "transfer"
+    ],
+    "answer": 2,
+    "why": "'In transit' means while being transported."
+   },
+   "collocations": [
+    "in transit",
+    "transit lounge"
+   ],
+   "family": [],
+   "synonyms": [
+    "transport"
+   ],
+   "sense_group": null,
+   "explain_model": "Something is in this state while it travels to its destination.",
+   "source_words": [
+    "transit"
+   ]
+  },
+  {
+   "id": "c1-criteria",
+   "level": "C1",
+   "headword": "criteria",
+   "variants": [],
+   "pos": "plural noun",
+   "register": "formal",
+   "definition": "the standards used to judge or decide something",
+   "german": [
+    "Kriterien"
+   ],
+   "examples": [
+    "What criteria are used to select the winners?",
+    "The applicant meets all the criteria."
+   ],
+   "gap": {
+    "text": "Price should not be the only one of our _____.",
+    "answers": [
+     "criteria"
+    ]
+   },
+   "choice": {
+    "text": "The panel judged each entry against strict _____.",
+    "options": [
+     "criteria",
+     "critics",
+     "criterion",
+     "crises"
+    ],
+    "answer": 0,
+    "why": "'Criteria' is the plural of 'criterion'."
+   },
+   "collocations": [
+    "meet the criteria",
+    "selection criteria"
+   ],
+   "family": [],
+   "synonyms": [
+    "standards"
+   ],
+   "sense_group": null,
+   "explain_model": "The points you check when you evaluate something.",
+   "source_words": [
+    "criteria"
+   ]
+  },
+  {
+   "id": "c1-bulk",
+   "level": "C1",
+   "headword": "bulk",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "the largest part of something",
+   "german": [
+    "Großteil",
+    "Masse"
+   ],
+   "examples": [
+    "The bulk of the work has already been done.",
+    "Students make up the bulk of our customers."
+   ],
+   "gap": {
+    "text": "The _____ of the money goes on rent.",
+    "answers": [
+     "bulk"
+    ]
+   },
+   "choice": {
+    "text": "Volunteers did the _____ of the organising.",
+    "options": [
+     "bulk",
+     "volume",
+     "size",
+     "body"
+    ],
+    "answer": 0,
+    "why": "The fixed expression is 'the bulk of'."
+   },
+   "collocations": [
+    "the bulk of",
+    "in bulk"
+   ],
+   "family": [],
+   "synonyms": [
+    "majority",
+    "most"
+   ],
+   "sense_group": null,
+   "explain_model": "The greater share of a whole.",
+   "source_words": [
+    "bulk"
+   ]
+  },
+  {
+   "id": "c1-marvel",
+   "level": "C1",
+   "headword": "marvel",
+   "variants": [],
+   "pos": "verb",
+   "register": "literary",
+   "definition": "to feel great surprise and admiration",
+   "german": [
+    "staunen",
+    "bewundern"
+   ],
+   "examples": [
+    "We marvelled at the view from the summit.",
+    "I marvel at her patience."
+   ],
+   "gap": {
+    "text": "Visitors still _____ at the skill of the ancient builders.",
+    "answers": [
+     "marvel"
+    ]
+   },
+   "choice": {
+    "text": "Crowds gathered to _____ at the fireworks.",
+    "options": [
+     "surprise",
+     "marvel",
+     "admire",
+     "astonish"
+    ],
+    "answer": 1,
+    "why": "'Marvel' takes 'at'; 'admire' takes a direct object."
+   },
+   "collocations": [
+    "marvel at"
+   ],
+   "family": [
+    {
+     "form": "marvellous",
+     "pos": "adjective",
+     "text": "The weather was absolutely _____.",
+     "answers": [
+      "marvellous"
+     ]
+    }
+   ],
+   "synonyms": [
+    "be amazed"
+   ],
+   "sense_group": null,
+   "explain_model": "To be filled with wonder when you see or think about something.",
+   "source_words": [
+    "marvel"
+   ]
+  },
+  {
+   "id": "c1-portray",
+   "level": "C1",
+   "headword": "portray",
+   "variants": [],
+   "pos": "verb",
+   "register": "formal",
+   "definition": "to describe or show someone or something in a particular way",
+   "german": [
+    "darstellen",
+    "porträtieren"
+   ],
+   "examples": [
+    "The novel portrays village life as harsh and dull.",
+    "He portrayed himself as a victim."
+   ],
+   "gap": {
+    "text": "The media often _____ young people as irresponsible.",
+    "answers": [
+     "portray"
+    ]
+   },
+   "choice": {
+    "text": "The actor was chosen to _____ the queen in her later years.",
+    "options": [
+     "portray",
+     "draw",
+     "perform",
+     "pretend"
+    ],
+    "answer": 0,
+    "why": "'Portray' means to represent in a film, book or report."
+   },
+   "collocations": [
+    "portray as"
+   ],
+   "family": [
+    {
+     "form": "portrayal",
+     "pos": "noun",
+     "text": "Her _____ of the nurse won an award.",
+     "answers": [
+      "portrayal"
+     ]
+    }
+   ],
+   "synonyms": [
+    "depict",
+    "represent"
+   ],
+   "sense_group": null,
+   "explain_model": "To present a picture of someone through words, images or acting.",
+   "source_words": [
+    "portray",
+    "portrayal"
+   ]
+  }
+ ],
+ "text": {
+  "type": "choice_cloze",
+  "title": "A small town festival",
+  "body": "The new music festival has quickly become the town's [1] cultural event, and this year it received national media [2]. The programme will [3] forty concerts spread over a single weekend. Several [4] groups will appear alongside professionals, and one young pianist is making her public [5]. Organisers, who started planning almost a year ago, say the [6] of styles is what makes the festival special, from traditional folk songs and jazz to experimental electronic music, so that listeners of every age can find something to enjoy. Most of the work is done by volunteers, who handle the [7] of the planning in their free time. Their reward, they say, is to see visitors [8] at what a small community can achieve when people are prepared to give up their evenings for something they care about.",
+  "gaps": [
+   {
+    "n": 1,
+    "options": [
+     "primitive",
+     "premium",
+     "premier",
+     "premiere"
+    ],
+    "answer": 2
+   },
+   {
+    "n": 2,
+    "options": [
+     "cover",
+     "blanket",
+     "covering",
+     "coverage"
+    ],
+    "answer": 3
+   },
+   {
+    "n": 3,
+    "options": [
+     "comprise",
+     "compose",
+     "constitute",
+     "consist"
+    ],
+    "answer": 0
+   },
+   {
+    "n": 4,
+    "options": [
+     "amateurish",
+     "spare",
+     "immature",
+     "amateur"
+    ],
+    "answer": 3
+   },
+   {
+    "n": 5,
+    "options": [
+     "entry",
+     "premiere",
+     "debut",
+     "opening"
+    ],
+    "answer": 2
+   },
+   {
+    "n": 6,
+    "options": [
+     "diversion",
+     "division",
+     "divide",
+     "diversity"
+    ],
+    "answer": 3
+   },
+   {
+    "n": 7,
+    "options": [
+     "volume",
+     "size",
+     "body",
+     "bulk"
+    ],
+    "answer": 3
+   },
+   {
+    "n": 8,
+    "options": [
+     "astonish",
+     "surprise",
+     "admire",
+     "marvel"
+    ],
+    "answer": 3
+   }
+  ]
+ }
+}

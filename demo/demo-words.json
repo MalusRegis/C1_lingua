@@ -1,0 +1,575 @@
+{
+ "schema": 1,
+ "batch_id": "demo-words",
+ "kind": "words",
+ "items": [
+  {
+   "id": "c1-trying",
+   "level": "C1",
+   "headword": "trying",
+   "variants": [],
+   "pos": "adjective",
+   "register": "neutral",
+   "definition": "annoying and difficult to deal with",
+   "german": [
+    "anstrengend",
+    "nervig",
+    "schwierig"
+   ],
+   "examples": [
+    "It has been a very trying week at the office.",
+    "The twins can be rather trying when they are tired."
+   ],
+   "gap": {
+    "text": "Waiting five hours at the airport was a very _____ experience.",
+    "answers": [
+     "trying"
+    ]
+   },
+   "choice": {
+    "text": "Her constant complaints are extremely _____.",
+    "options": [
+     "testing out",
+     "trying",
+     "striving",
+     "tempting"
+    ],
+    "answer": 1,
+    "why": "'Trying' describes something that tests your patience."
+   },
+   "collocations": [
+    "a trying time",
+    "a trying day"
+   ],
+   "family": [],
+   "synonyms": [
+    "tiresome",
+    "exasperating"
+   ],
+   "sense_group": null,
+   "explain_model": "It means that something is hard to put up with and tests your patience.",
+   "source_words": [
+    "trying"
+   ]
+  },
+  {
+   "id": "c1-hence",
+   "level": "C1",
+   "headword": "hence",
+   "variants": [],
+   "pos": "adverb",
+   "register": "formal",
+   "definition": "for this reason",
+   "german": [
+    "daher",
+    "folglich"
+   ],
+   "examples": [
+    "The ground is wet, hence the need for boots.",
+    "Demand has risen and hence so have prices."
+   ],
+   "gap": {
+    "text": "The factory closed; _____ the high local unemployment.",
+    "answers": [
+     "hence"
+    ]
+   },
+   "choice": {
+    "text": "She grew up in Madrid, _____ her fluent Spanish.",
+    "options": [
+     "since",
+     "whereas",
+     "hence",
+     "thereby"
+    ],
+    "answer": 2,
+    "why": "'Hence' can be followed directly by a noun phrase."
+   },
+   "collocations": [
+    "hence the need for"
+   ],
+   "family": [],
+   "synonyms": [
+    "thus",
+    "therefore"
+   ],
+   "sense_group": null,
+   "explain_model": "It introduces a result of what has just been said.",
+   "source_words": [
+    "hence"
+   ]
+  },
+  {
+   "id": "c1-coverage",
+   "level": "C1",
+   "headword": "coverage",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "the way a news story is reported in the media",
+   "german": [
+    "Berichterstattung"
+   ],
+   "examples": [
+    "The trial received wide coverage in the national press.",
+    "Live coverage of the election starts at six."
+   ],
+   "gap": {
+    "text": "The scandal attracted extensive media _____.",
+    "answers": [
+     "coverage"
+    ]
+   },
+   "choice": {
+    "text": "The channel's _____ of the floods was criticised as sensational.",
+    "options": [
+     "coverage",
+     "cover",
+     "publicity",
+     "covering"
+    ],
+    "answer": 0,
+    "why": "'Coverage' is the usual word for how the media report an event."
+   },
+   "collocations": [
+    "media coverage",
+    "live coverage",
+    "extensive coverage"
+   ],
+   "family": [],
+   "synonyms": [
+    "reporting"
+   ],
+   "sense_group": null,
+   "explain_model": "It is the amount and kind of attention that news media give to something.",
+   "source_words": [
+    "coverage"
+   ]
+  },
+  {
+   "id": "c1-debut",
+   "level": "C1",
+   "headword": "debut",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "a person's first public appearance or first piece of work of a kind",
+   "german": [
+    "Debüt",
+    "erster Auftritt"
+   ],
+   "examples": [
+    "The singer made her debut at a small club in Leipzig.",
+    "His debut novel won two prizes."
+   ],
+   "gap": {
+    "text": "The young striker made his _____ for the club on Saturday.",
+    "answers": [
+     "debut"
+    ]
+   },
+   "choice": {
+    "text": "The band's _____ album sold surprisingly well.",
+    "options": [
+     "entry",
+     "debut",
+     "premiere",
+     "opening"
+    ],
+    "answer": 1,
+    "why": "A first album by an artist is a 'debut album'."
+   },
+   "collocations": [
+    "make your debut",
+    "debut album"
+   ],
+   "family": [],
+   "synonyms": [
+    "first appearance"
+   ],
+   "sense_group": null,
+   "explain_model": "It is the first time someone performs or publishes something in public.",
+   "source_words": [
+    "debut"
+   ]
+  },
+  {
+   "id": "c1-premier",
+   "level": "C1",
+   "headword": "premier",
+   "variants": [],
+   "pos": "adjective",
+   "register": "formal",
+   "definition": "best or most important",
+   "german": [
+    "führend",
+    "erstklassig"
+   ],
+   "examples": [
+    "The city is the region's premier tourist destination.",
+    "It is one of the country's premier research centres."
+   ],
+   "gap": {
+    "text": "This is the nation's _____ event for young scientists.",
+    "answers": [
+     "premier"
+    ]
+   },
+   "choice": {
+    "text": "Wimbledon is often called the world's _____ tennis tournament.",
+    "options": [
+     "premiere",
+     "premier",
+     "primitive",
+     "primary"
+    ],
+    "answer": 1,
+    "why": "'Premier' means the most important or highest in rank."
+   },
+   "collocations": [
+    "premier league",
+    "premier event"
+   ],
+   "family": [],
+   "synonyms": [
+    "leading",
+    "foremost"
+   ],
+   "sense_group": null,
+   "explain_model": "It describes the one that ranks above the others.",
+   "source_words": [
+    "premier"
+   ]
+  },
+  {
+   "id": "c1-comprise",
+   "level": "C1",
+   "headword": "comprise",
+   "variants": [],
+   "pos": "verb",
+   "register": "formal",
+   "definition": "to consist of; to be made up of",
+   "german": [
+    "umfassen",
+    "bestehen aus"
+   ],
+   "examples": [
+    "The collection comprises over two hundred paintings.",
+    "Women comprise just a third of the committee."
+   ],
+   "gap": {
+    "text": "The course _____ lectures, seminars and a final project.",
+    "answers": [
+     "comprises"
+    ]
+   },
+   "choice": {
+    "text": "The flat _____ two bedrooms, a kitchen and a bathroom.",
+    "options": [
+     "composes",
+     "consists",
+     "comprises",
+     "involves"
+    ],
+    "answer": 2,
+    "why": "'Comprise' takes no preposition; 'consist' needs 'of'."
+   },
+   "collocations": [
+    "be comprised of"
+   ],
+   "family": [],
+   "synonyms": [
+    "consist of",
+    "include"
+   ],
+   "sense_group": null,
+   "explain_model": "To have the things mentioned as its parts or members.",
+   "source_words": [
+    "comprise"
+   ]
+  },
+  {
+   "id": "c1-amateur",
+   "level": "C1",
+   "headword": "amateur",
+   "variants": [],
+   "pos": "adjective",
+   "register": "neutral",
+   "definition": "doing something for enjoyment, not as a paid job",
+   "german": [
+    "Amateur-",
+    "Hobby-"
+   ],
+   "examples": [
+    "He is a keen amateur photographer.",
+    "The play was performed by an amateur theatre group."
+   ],
+   "gap": {
+    "text": "She won the _____ golf championship twice.",
+    "answers": [
+     "amateur"
+    ]
+   },
+   "choice": {
+    "text": "The club is open to _____ astronomers of all ages.",
+    "options": [
+     "spare",
+     "amateurish",
+     "amateur",
+     "immature"
+    ],
+    "answer": 2,
+    "why": "Someone who does an activity as a hobby is an 'amateur'."
+   },
+   "collocations": [
+    "amateur dramatics",
+    "amateur athlete"
+   ],
+   "family": [],
+   "synonyms": [
+    "non-professional"
+   ],
+   "sense_group": null,
+   "explain_model": "It describes people who are not paid for what they do.",
+   "source_words": [
+    "amateur"
+   ]
+  },
+  {
+   "id": "c1-diversity",
+   "level": "C1",
+   "headword": "diversity",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "the fact that many different types of people or things are included",
+   "german": [
+    "Vielfalt"
+   ],
+   "examples": [
+    "The city is proud of its cultural diversity.",
+    "The reef supports a remarkable diversity of life."
+   ],
+   "gap": {
+    "text": "The company wants greater _____ among its staff.",
+    "answers": [
+     "diversity"
+    ]
+   },
+   "choice": {
+    "text": "The _____ of opinions made the discussion lively.",
+    "options": [
+     "divide",
+     "diversion",
+     "division",
+     "diversity"
+    ],
+    "answer": 3,
+    "why": "'Diversity' means a wide variety."
+   },
+   "collocations": [
+    "cultural diversity",
+    "biological diversity"
+   ],
+   "family": [],
+   "synonyms": [
+    "variety"
+   ],
+   "sense_group": null,
+   "explain_model": "A group has this when its members differ in many ways.",
+   "source_words": [
+    "diversity"
+   ]
+  },
+  {
+   "id": "c1-bulk",
+   "level": "C1",
+   "headword": "bulk",
+   "variants": [],
+   "pos": "noun",
+   "register": "neutral",
+   "definition": "the largest part of something",
+   "german": [
+    "Großteil",
+    "Masse"
+   ],
+   "examples": [
+    "The bulk of the work has already been done.",
+    "Students make up the bulk of our customers."
+   ],
+   "gap": {
+    "text": "The _____ of the money goes on rent.",
+    "answers": [
+     "bulk"
+    ]
+   },
+   "choice": {
+    "text": "Volunteers did the _____ of the organising.",
+    "options": [
+     "bulk",
+     "volume",
+     "size",
+     "body"
+    ],
+    "answer": 0,
+    "why": "The fixed expression is 'the bulk of'."
+   },
+   "collocations": [
+    "the bulk of",
+    "in bulk"
+   ],
+   "family": [],
+   "synonyms": [
+    "majority",
+    "most"
+   ],
+   "sense_group": null,
+   "explain_model": "The greater share of a whole.",
+   "source_words": [
+    "bulk"
+   ]
+  },
+  {
+   "id": "c1-marvel",
+   "level": "C1",
+   "headword": "marvel",
+   "variants": [],
+   "pos": "verb",
+   "register": "literary",
+   "definition": "to feel great surprise and admiration",
+   "german": [
+    "staunen",
+    "bewundern"
+   ],
+   "examples": [
+    "We marvelled at the view from the summit.",
+    "I marvel at her patience."
+   ],
+   "gap": {
+    "text": "Visitors still _____ at the skill of the ancient builders.",
+    "answers": [
+     "marvel"
+    ]
+   },
+   "choice": {
+    "text": "Crowds gathered to _____ at the fireworks.",
+    "options": [
+     "surprise",
+     "marvel",
+     "admire",
+     "astonish"
+    ],
+    "answer": 1,
+    "why": "'Marvel' takes 'at'; 'admire' takes a direct object."
+   },
+   "collocations": [
+    "marvel at"
+   ],
+   "family": [
+    {
+     "form": "marvellous",
+     "pos": "adjective",
+     "text": "The weather was absolutely _____.",
+     "answers": [
+      "marvellous"
+     ]
+    }
+   ],
+   "synonyms": [
+    "be amazed"
+   ],
+   "sense_group": null,
+   "explain_model": "To be filled with wonder when you see or think about something.",
+   "source_words": [
+    "marvel"
+   ]
+  }
+ ],
+ "text": {
+  "type": "choice_cloze",
+  "title": "A small town festival",
+  "body": "The new music festival has quickly become the town's [1] cultural event, and this year it received national media [2]. The programme will [3] forty concerts spread over a single weekend. Several [4] groups will appear alongside professionals, and one young pianist is making her public [5]. Organisers, who started planning almost a year ago, say the [6] of styles is what makes the festival special, from traditional folk songs and jazz to experimental electronic music, so that listeners of every age can find something to enjoy. Most of the work is done by volunteers, who handle the [7] of the planning in their free time. Their reward, they say, is to see visitors [8] at what a small community can achieve when people are prepared to give up their evenings for something they care about.",
+  "gaps": [
+   {
+    "n": 1,
+    "options": [
+     "primitive",
+     "premium",
+     "premier",
+     "premiere"
+    ],
+    "answer": 2
+   },
+   {
+    "n": 2,
+    "options": [
+     "cover",
+     "blanket",
+     "covering",
+     "coverage"
+    ],
+    "answer": 3
+   },
+   {
+    "n": 3,
+    "options": [
+     "comprise",
+     "compose",
+     "constitute",
+     "consist"
+    ],
+    "answer": 0
+   },
+   {
+    "n": 4,
+    "options": [
+     "amateurish",
+     "spare",
+     "immature",
+     "amateur"
+    ],
+    "answer": 3
+   },
+   {
+    "n": 5,
+    "options": [
+     "entry",
+     "premiere",
+     "debut",
+     "opening"
+    ],
+    "answer": 2
+   },
+   {
+    "n": 6,
+    "options": [
+     "diversion",
+     "division",
+     "divide",
+     "diversity"
+    ],
+    "answer": 3
+   },
+   {
+    "n": 7,
+    "options": [
+     "volume",
+     "size",
+     "body",
+     "bulk"
+    ],
+    "answer": 3
+   },
+   {
+    "n": 8,
+    "options": [
+     "astonish",
+     "surprise",
+     "admire",
+     "marvel"
+    ],
+    "answer": 3
+   }
+  ]
+ }
+}

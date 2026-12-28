@@ -1,0 +1,176 @@
+{
+ "schema": 1,
+ "batch_id": "demo-grammar",
+ "kind": "grammar",
+ "items": [
+  {
+   "id": "g-01",
+   "level": "C1",
+   "title": "Perfect and continuous aspect",
+   "rule": "Perfect forms link an action to a later point in time. Continuous forms show that it is in progress, repeated or temporary. State verbs such as know, own or belong are not normally used in the continuous.",
+   "german": "Das Perfect verbindet eine Handlung mit einem späteren Zeitpunkt. Die Continuous-Form zeigt Verlauf, Wiederholung oder Vorübergehendes. Zustandsverben stehen normalerweise nicht im Continuous.",
+   "examples": [
+    "I have read three of her novels.",
+    "I have been reading all afternoon, so my eyes hurt.",
+    "By then they had been waiting for two hours."
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "text": "She _____ for the company since 2019. (work)",
+     "answers": [
+      "has been working",
+      "has worked"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "By the time we arrived, the film _____. (already / start)",
+     "answers": [
+      "had already started"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "This time next June, I _____ for six months. (study)",
+     "answers": [
+      "will have been studying"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "I _____ him for years, but I have never visited his home. (know)",
+     "answers": [
+      "have known"
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "I am knowing her since we were children.",
+     "answers": [
+      "I have known her since we were children.",
+      "I've known her since we were children."
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "He was tired because he has been driving all night.",
+     "answers": [
+      "He was tired because he had been driving all night."
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "How many cups of coffee have you been drinking today?",
+     "answers": [
+      "How many cups of coffee have you drunk today?"
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "By next month we will live here for ten years.",
+     "answers": [
+      "By next month we will have lived here for ten years.",
+      "By next month we will have been living here for ten years."
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "I started learning the piano five years ago.",
+     "keyword": "BEEN",
+     "text": "I _____ the piano for five years.",
+     "answers": [
+      "have been learning"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "This is my first visit to Scotland.",
+     "keyword": "NEVER",
+     "text": "I _____ Scotland before.",
+     "answers": [
+      "have never visited",
+      "have never been to"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "The last time I saw Tom was in May.",
+     "keyword": "SINCE",
+     "text": "I _____ May.",
+     "answers": [
+      "have not seen Tom since"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "The rain began before we left and was still falling when we got home.",
+     "keyword": "BEEN",
+     "text": "It _____ for some time when we got home.",
+     "answers": [
+      "had been raining"
+     ]
+    }
+   ],
+   "explain_prompt": "When would you choose the present perfect continuous instead of the present perfect simple? Give an example.",
+   "explain_model": "The continuous stresses that an activity has been going on or explains a visible result; the simple stresses completion or number, as in 'I have been painting' and 'I have painted two rooms'."
+  }
+ ],
+ "text": {
+  "type": "open_cloze",
+  "title": "A year abroad",
+  "body": "When Lena moved to Lisbon, she [1] never lived abroad before. She has now [2] there for almost a year, and she says the city [3] changed her completely. At first she must [4] felt lonely, although she rarely admitted it. By next summer she will [5] finished her course, and she is already wondering what to do next. She is bound [6] miss her friends if she leaves. Her parents think she [7] to come home, but she might well decide to stay. Whatever happens, she needn't [8] worried about fitting in, because she managed it easily.",
+  "gaps": [
+   {
+    "n": 1,
+    "answers": [
+     "had"
+    ]
+   },
+   {
+    "n": 2,
+    "answers": [
+     "been",
+     "lived"
+    ]
+   },
+   {
+    "n": 3,
+    "answers": [
+     "has"
+    ]
+   },
+   {
+    "n": 4,
+    "answers": [
+     "have"
+    ]
+   },
+   {
+    "n": 5,
+    "answers": [
+     "have"
+    ]
+   },
+   {
+    "n": 6,
+    "answers": [
+     "to"
+    ]
+   },
+   {
+    "n": 7,
+    "answers": [
+     "ought",
+     "needs"
+    ]
+   },
+   {
+    "n": 8,
+    "answers": [
+     "have"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "schema": 1,
+ "batch_id": "demo-phrases",
+ "kind": "phrases",
+ "items": [
+  {
+   "id": "c1-figure-out",
+   "level": "C1",
+   "headword": "figure out",
+   "variants": [],
+   "pos": "phrasal verb",
+   "register": "neutral",
+   "definition": "to understand something or find the answer by thinking about it",
+   "german": [
+    "herausfinden",
+    "herausbekommen",
+    "verstehen"
+   ],
+   "examples": [
+    "She finally figured out how the lock worked.",
+    "I cannot figure out why the printer keeps stopping."
+   ],
+   "gap": {
+    "text": "It is not always easy to _____ what a customer really wants.",
+    "answers": [
+     "figure out"
+    ]
+   },
+   "choice": {
+    "text": "The engineers needed a week to _____ what had caused the fault.",
+    "options": [
+     "figure out",
+     "figure up",
+     "think out",
+     "make off"
+    ],
+    "answer": 0,
+    "why": "'Figure out' is the phrasal verb for understanding or solving something."
+   },
+   "collocations": [
+    "figure out how",
+    "figure out why",
+    "figure out a solution"
+   ],
+   "family": [],
+   "synonyms": [
+    "work out",
+    "solve"
+   ],
+   "sense_group": null,
+   "explain_model": "To understand something or find an answer after thinking about it.",
+   "source_words": []
+  },
+  {
+   "id": "c1-on-the-whole",
+   "level": "C1",
+   "headword": "on the whole",
+   "variants": [],
+   "pos": "expression",
+   "register": "neutral",
+   "definition": "generally, when everything is considered",
+   "german": [
+    "im Großen und Ganzen",
+    "insgesamt"
+   ],
+   "examples": [
+    "On the whole, the trip was a success.",
+    "The reviews were, on the whole, positive."
+   ],
+   "gap": {
+    "text": "The results were, _____, better than we had hoped.",
+    "answers": [
+     "on the whole"
+    ]
+   },
+   "choice": {
+    "text": "_____, I am happy with how the course went.",
+    "options": [
+     "On the whole",
+     "On the hole",
+     "In the whole",
+     "At whole"
+    ],
+    "answer": 0,
+    "why": "'On the whole' is the fixed expression for 'in general'."
+   },
+   "collocations": [
+    "on the whole positive",
+    "on the whole satisfied"
+   ],
+   "family": [],
+   "synonyms": [
+    "generally",
+    "by and large"
+   ],
+   "sense_group": null,
+   "explain_model": "It introduces a general judgement that ignores small exceptions.",
+   "source_words": []
+  }
+ ],
+ "text": {
+  "type": "choice_cloze",
+  "title": "A new bookshelf",
+  "body": "Maya had never built a bookshelf before, so she spent the first evening trying to [1] how the pieces fitted together. Her brother, who had [2] the same puzzle the week before, offered to help, but she wanted to solve it herself. [3], she found the instructions clear, although the diagrams were very small. By midnight she had [4] that two screws were missing, and the shop sent replacements the next morning. Her brother admitted that he was still [5] why his own bookshelf leaned to one side. Maya says that a stranger's problem is never easy to [6], but a patient friend usually helps. The finished shelf is, [7], quite sturdy, and [8] she would recommend the shop to anyone who enjoys a small challenge.",
+  "gaps": [
+   {
+    "n": 1,
+    "options": [
+     "figure out",
+     "figures out",
+     "figured out",
+     "figuring out"
+    ],
+    "answer": 0
+   },
+   {
+    "n": 2,
+    "options": [
+     "figure out",
+     "figures out",
+     "figured out",
+     "figuring out"
+    ],
+    "answer": 2
+   },
+   {
+    "n": 3,
+    "options": [
+     "On the whole",
+     "In the whole",
+     "At the whole",
+     "On whole"
+    ],
+    "answer": 0
+   },
+   {
+    "n": 4,
+    "options": [
+     "figure out",
+     "figures out",
+     "figured out",
+     "figuring out"
+    ],
+    "answer": 2
+   },
+   {
+    "n": 5,
+    "options": [
+     "figure out",
+     "figures out",
+     "figured out",
+     "figuring out"
+    ],
+    "answer": 3
+   },
+   {
+    "n": 6,
+    "options": [
+     "figure out",
+     "figures out",
+     "figured out",
+     "figuring out"
+    ],
+    "answer": 0
+   },
+   {
+    "n": 7,
+    "options": [
+     "on the whole",
+     "on the hole",
+     "in the whole",
+     "on whole"
+    ],
+    "answer": 0
+   },
+   {
+    "n": 8,
+    "options": [
+     "on the whole",
+     "on the hole",
+     "in the whole",
+     "on whole"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

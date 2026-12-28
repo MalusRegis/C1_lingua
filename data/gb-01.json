@@ -1,0 +1,418 @@
+{
+ "schema": 1,
+ "batch_id": "gb-01",
+ "kind": "grammar",
+ "items": [
+  {
+   "id": "g-01",
+   "level": "C1",
+   "title": "Perfect and continuous aspect",
+   "rule": "Perfect forms link an action to a later point in time. Continuous forms show that it is in progress, repeated or temporary. State verbs such as know, own or belong are not normally used in the continuous.",
+   "german": "Das Perfect verbindet eine Handlung mit einem späteren Zeitpunkt. Die Continuous-Form zeigt Verlauf, Wiederholung oder Vorübergehendes. Zustandsverben stehen normalerweise nicht im Continuous.",
+   "examples": [
+    "I have read three of her novels.",
+    "I have been reading all afternoon, so my eyes hurt.",
+    "By then they had been waiting for two hours."
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "text": "She _____ for the company since 2019. (work)",
+     "answers": [
+      "has been working",
+      "has worked"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "By the time we arrived, the film _____. (already / start)",
+     "answers": [
+      "had already started"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "This time next June, I _____ for six months. (study)",
+     "answers": [
+      "will have been studying"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "I _____ him for years, but I have never visited his home. (know)",
+     "answers": [
+      "have known"
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "I am knowing her since we were children.",
+     "answers": [
+      "I have known her since we were children.",
+      "I've known her since we were children."
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "He was tired because he has been driving all night.",
+     "answers": [
+      "He was tired because he had been driving all night."
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "How many cups of coffee have you been drinking today?",
+     "answers": [
+      "How many cups of coffee have you drunk today?"
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "By next month we will live here for ten years.",
+     "answers": [
+      "By next month we will have lived here for ten years.",
+      "By next month we will have been living here for ten years."
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "I started learning the piano five years ago.",
+     "keyword": "BEEN",
+     "text": "I _____ the piano for five years.",
+     "answers": [
+      "have been learning"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "This is my first visit to Scotland.",
+     "keyword": "NEVER",
+     "text": "I _____ Scotland before.",
+     "answers": [
+      "have never visited",
+      "have never been to"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "The last time I saw Tom was in May.",
+     "keyword": "SINCE",
+     "text": "I _____ May.",
+     "answers": [
+      "have not seen Tom since"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "The rain began before we left and was still falling when we got home.",
+     "keyword": "BEEN",
+     "text": "It _____ for some time when we got home.",
+     "answers": [
+      "had been raining"
+     ]
+    }
+   ],
+   "explain_prompt": "When would you choose the present perfect continuous instead of the present perfect simple? Give an example.",
+   "explain_model": "The continuous stresses that an activity has been going on or explains a visible result; the simple stresses completion or number, as in 'I have been painting' and 'I have painted two rooms'."
+  },
+  {
+   "id": "g-02",
+   "level": "C1",
+   "title": "Future forms",
+   "rule": "Use will for predictions and decisions made now, going to for plans and visible evidence, the present continuous for arrangements, and the present simple for timetables. The future continuous describes something in progress; the future perfect something finished before a point.",
+   "german": "Will für Vorhersagen und spontane Entschlüsse, going to für Pläne und sichtbare Anzeichen, Present Continuous für Verabredungen, Present Simple für Fahrpläne.",
+   "examples": [
+    "Look at those clouds",
+    "it is going to pour.",
+    "The train leaves at six.",
+    "This time tomorrow I will be flying to Rome."
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "text": "The conference _____ at nine tomorrow, according to the programme. (begin)",
+     "answers": [
+      "begins",
+      "will begin"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "Don't phone at eight; we _____ dinner then. (have)",
+     "answers": [
+      "will be having",
+      "'ll be having"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "By Friday she _____ all her exams. (finish)",
+     "answers": [
+      "will have finished",
+      "'ll have finished"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "Watch out! You _____ that vase over. (knock)",
+     "answers": [
+      "are going to knock"
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "I will call you as soon as I will arrive.",
+     "answers": [
+      "I will call you as soon as I arrive.",
+      "I'll call you as soon as I arrive."
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "By 2030 the city will be completing the new line.",
+     "answers": [
+      "By 2030 the city will have completed the new line."
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "If it will rain tomorrow, we will cancel the picnic.",
+     "answers": [
+      "If it rains tomorrow, we will cancel the picnic.",
+      "If it rains tomorrow, we'll cancel the picnic."
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "This time next week we are lying on a beach.",
+     "answers": [
+      "This time next week we will be lying on a beach.",
+      "This time next week we'll be lying on a beach."
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "The meeting is certain to be cancelled.",
+     "keyword": "BOUND",
+     "text": "The meeting _____ cancelled.",
+     "answers": [
+      "is bound to be"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "The play was on the point of starting when the lights failed.",
+     "keyword": "ABOUT",
+     "text": "The play _____ when the lights failed.",
+     "answers": [
+      "was about to start",
+      "was about to begin"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "It is very likely that they will win.",
+     "keyword": "LIKELY",
+     "text": "They _____ win.",
+     "answers": [
+      "are very likely to"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "The Prime Minister is due to open the museum on Monday.",
+     "keyword": "IS",
+     "text": "The Prime Minister _____ the museum on Monday.",
+     "answers": [
+      "is to open",
+      "is expected to open"
+     ]
+    }
+   ],
+   "explain_prompt": "Explain the difference between the future continuous and the future perfect, with an example of each.",
+   "explain_model": "The future continuous shows an action in progress at a future time; the future perfect shows an action completed before it."
+  },
+  {
+   "id": "g-03",
+   "level": "C1",
+   "title": "Modals of deduction and speculation, past modals",
+   "rule": "Use must when you are sure something is true, can't when you are sure it is not, and may, might or could when it is possible. For the past, add have and a past participle. Should have and needn't have criticise or comment on past actions.",
+   "german": "Must für sichere Schlussfolgerungen, can't für Ausgeschlossenes, may/might/could für Mögliches. Für die Vergangenheit: Modalverb + have + Partizip.",
+   "examples": [
+    "You must be exhausted.",
+    "She can't have forgotten",
+    "I reminded her this morning.",
+    "You needn't have bought milk",
+    "we had plenty."
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "text": "The lights are off. They _____ out. (go)",
+     "answers": [
+      "must have gone"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "He _____ the email; he never checks his inbox at weekends. (not / see)",
+     "answers": [
+      "can't have seen",
+      "may not have seen",
+      "might not have seen",
+      "cannot have seen"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "You _____ me you would be late; I waited for an hour. (tell)",
+     "answers": [
+      "should have told",
+      "could have told",
+      "might have told"
+     ]
+    },
+    {
+     "type": "gap",
+     "text": "I'm not sure where Ana is. She _____ in the library. (be)",
+     "answers": [
+      "might be",
+      "may be",
+      "could be"
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "You mustn't have paid; entry was free today.",
+     "answers": [
+      "You needn't have paid",
+      "entry was free today.",
+      "You need not have paid",
+      "entry was free today."
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "He can have left already; his coat is still here.",
+     "answers": [
+      "He can't have left already",
+      "his coat is still here.",
+      "He cannot have left already",
+      "his coat is still here."
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "You should of asked for help.",
+     "answers": [
+      "You should have asked for help.",
+      "You should've asked for help."
+     ]
+    },
+    {
+     "type": "correct",
+     "text": "She must to be very proud of herself.",
+     "answers": [
+      "She must be very proud of herself."
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "I am sure he was joking.",
+     "keyword": "MUST",
+     "text": "He _____ joking.",
+     "answers": [
+      "must have been"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "It was a mistake for you to lend him money.",
+     "keyword": "SHOULD",
+     "text": "You _____ him money.",
+     "answers": [
+      "should not have lent",
+      "shouldn't have lent"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "Perhaps they missed the turning.",
+     "keyword": "MIGHT",
+     "text": "They _____ the turning.",
+     "answers": [
+      "might have missed"
+     ]
+    },
+    {
+     "type": "transform",
+     "original": "It was unnecessary for us to book, but we did.",
+     "keyword": "NEED",
+     "text": "We _____ booked.",
+     "answers": [
+      "need not have"
+     ]
+    }
+   ],
+   "explain_prompt": "What is the difference between 'needn't have done' and 'didn't need to do'? Give an example.",
+   "explain_model": "'Needn't have done' means someone did something that turned out to be unnecessary; 'didn't need to do' means it was unnecessary and often was not done."
+  }
+ ],
+ "text": {
+  "type": "open_cloze",
+  "title": "A year abroad",
+  "body": "When Lena moved to Lisbon, she [1] never lived abroad before. She has now [2] there for almost a year, and she says the city [3] changed her completely. At first she must [4] felt lonely, although she rarely admitted it. By next summer she will [5] finished her course, and she is already wondering what to do next. She is bound [6] miss her friends if she leaves. Her parents think she [7] to come home, but she might well decide to stay. Whatever happens, she needn't [8] worried about fitting in, because she managed it easily.",
+  "gaps": [
+   {
+    "n": 1,
+    "answers": [
+     "had"
+    ]
+   },
+   {
+    "n": 2,
+    "answers": [
+     "been",
+     "lived"
+    ]
+   },
+   {
+    "n": 3,
+    "answers": [
+     "has"
+    ]
+   },
+   {
+    "n": 4,
+    "answers": [
+     "have"
+    ]
+   },
+   {
+    "n": 5,
+    "answers": [
+     "have"
+    ]
+   },
+   {
+    "n": 6,
+    "answers": [
+     "to"
+    ]
+   },
+   {
+    "n": 7,
+    "answers": [
+     "ought",
+     "needs"
+    ]
+   },
+   {
+    "n": 8,
+    "answers": [
+     "have"
+    ]
+   }
+  ]
+ }
+}
